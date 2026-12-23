@@ -17,3 +17,5 @@
 - [Rights and panel](Rights-and-panel)
 - [Configuration](Configuration)
 - [Development](Development)
+
+- [Changelog](Changelog)

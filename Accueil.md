@@ -41,7 +41,7 @@ Autres assistants (Claude Desktop, Cursor, VS Code…) et étapes détaillées :
 | [Configuration](Configuration-FR) | Profils d'outils, variables d'environnement, détection, notes par hébergeur |
 | [Développement](Developpement) | Tests et feuille de route |
 | [Exemple de configuration](https://github.com/Prince-des-Lilas-III/cpanel-mcp-fr/blob/main/docs/config.example.json) | Fichier de paramétrage complet |
-| [Journal des versions](https://github.com/Prince-des-Lilas-III/cpanel-mcp-fr/blob/main/CHANGELOG.md) | Ce qui change à chaque version (en anglais) |
+| [Journal des versions](Changelog) | Ce qui change à chaque version (en anglais) |
 | [Politique de sécurité](https://github.com/Prince-des-Lilas-III/cpanel-mcp-fr/blob/main/.github/SECURITY.md) | Signaler une faille |
 
 ## Sécurité

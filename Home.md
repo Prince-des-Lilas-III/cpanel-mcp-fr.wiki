@@ -43,7 +43,7 @@ Other assistants (Claude Desktop, Cursor, VS Code…) and detailed steps: [Insta
 | [Configuration](Configuration) | Tool profiles, environment variables, detection, host notes |
 | [Development](Development) | Tests and roadmap |
 | [Example configuration](https://github.com/Prince-des-Lilas-III/cpanel-mcp-fr/blob/main/docs/config.example.json) | Complete settings file |
-| [Changelog](https://github.com/Prince-des-Lilas-III/cpanel-mcp-fr/blob/main/CHANGELOG.md) | What changed in each version |
+| [Changelog](Changelog) | What changed in each version |
 | [Security policy](https://github.com/Prince-des-Lilas-III/cpanel-mcp-fr/blob/main/.github/SECURITY.md) | Report a vulnerability |
 
 ## Security notes
